@@ -21,6 +21,6 @@ Follow a wall at 15 cm using ToF sensors and PID control.
 - **Status:** Wiring is incomplete; nothing has been tested yet.
 - **Problems:** i faced difficulty while assembling the 2WD chassis mainly fitting the motors. but i figured it out using referred yt tutorials.
 - **What I learned:**
-- i learnt how to solder more properly using flux
-- i learned how the lithium battery gives power to the motors and about the polarity of wires.
+  - i learnt how to solder more properly using flux
+  - i learned how the lithium battery gives power to the motors and about the polarity of wires.
 - **Next:** Finish power, motor driver and sensor wiring, check with a multimeter, then test the motors.
